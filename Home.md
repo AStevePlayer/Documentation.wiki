@@ -2,7 +2,18 @@ Welcome to the Documentation wiki!
 
 # Access
 
-How to access.
+1. SSH into the TXT Controller:
+
+- Hostname: '192.168.0.10'
+- Username: 'ft'
+- Password: 'fischertechnik'
+- Command: 'ssh ft@192.168.0.10'
+
+2. Access Logs
+
+- Example log file path: 'workplace/gatewayplc/log.txt
+- To monitor logs in real-time:
+'tail -f workplace/gatewayplc/log.txt'
 
 # Use
 
