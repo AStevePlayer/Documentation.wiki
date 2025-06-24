@@ -4,16 +4,16 @@ Welcome to the Documentation wiki!
 
 1. SSH into the TXT Controller:
 
-- Hostname: '192.168.0.10'
-- Username: 'ft'
-- Password: 'fischertechnik'
-- Command: 'ssh ft@192.168.0.10'
+- Hostname: `192.168.0.10`
+- Username: `ft`
+- Password: `fischertechnik`
+- Command: `ssh ft@192.168.0.10`
 
 2. Access Logs
 
-- Example log file path: 'workplace/gatewayplc/log.txt
+- Example log file path: `workplace/gatewayplc/log.txt`
 - To monitor logs in real-time:
-'tail -f workplace/gatewayplc/log.txt'
+`tail -f workplace/gatewayplc/log.txt`
 
 # Use
 
