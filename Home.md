@@ -23,9 +23,15 @@ Welcome to the Documentation wiki!
 
 + Node-Red
 
+For the implementation of the dashboard, Node-Red was used. This is not the Node-Red instance that was linked with the factory and is local on the raspberry pi. This is the Node-Red instance that is located on an EC2 instance at AWS. A significant benefit of Node-Red is its capacity to facilitate the transmission and reception of messages through a dashboard. AWS Grafana, for instance, is only capable of visualising messages in its standard version and does not possess the functionality to send messages itself. It is possible for Node Red to incorporate this within a single toll. in later chapters, the reader will be instructed on the methods by which Node Red can be installed on AWS. Node-Red is a visual programming environment for creating IoT applications and flow-based automation. It enables users to establish connections between various devices and services by dragging and dropping nodes within a graphical editor to create workflows. Node-Red is based on Node.js and provides a palette of pre-defined nodes for functions such as data processing, database access, HTTP requests, email dispatch, and many others. These nodes can be connected to create complex automations without requiring extensive programming knowledge.
+
 + Docker
 
+Docker provides the ability to package and run an application in a loosely isolated environment called a container. The isolation and security allow multiple containers to run simultaneously on a single host. Containers are lightweight and contain everything needed to run the application, eliminating dependencies on pre-installed elements. Containers can be used simultaneously by different users, ensuring that each user receives the same container functioning in the same way. The separation of applications from the underlying infrastructure enables rapid deployment of software. Infrastructure management can thus be handled in the same way as application management. Using Docker methods for deployment, testing, and delivery of code enables a significant reduction in the time between writing code and running it in production.
+
 + Amazon Web Services
+
+The architecture of the implemented system is based on a modular and cloud-native approach using various Amazon Web Services (AWS) components to ensure flexibility, scalability, and vendor independence.
 
 + AWS IoT Core
 
