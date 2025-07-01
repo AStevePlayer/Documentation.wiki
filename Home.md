@@ -15,6 +15,10 @@ Welcome to the Documentation wiki!
 - To monitor logs in real-time:
 `tail -f workplace/gatewayplc/log.txt`
 
+# System Architecture
+
+![System Architecture](https://github.com/AStevePlayer/Documentation/blob/main/system_overview.png?raw=true)
+
 # Use
 
 How to use.
