@@ -19,6 +19,34 @@ Welcome to the Documentation wiki!
 
 ![System Architecture](https://github.com/AStevePlayer/Documentation/blob/main/system_overview.png?raw=true)
 
+# Components
+
++ Node-Red
+
++ Docker
+
++ Amazon Web Services
+
++ AWS IoT Core
+
++ IoT Rules Engine
+
++ AWS Cloudwatch
+
++ AWS IAM
+
++ AWS Sitewise
+
++ AWS Lambda
+
++ Amazon Managed Grafana
+
++ AWS IoT TwinMaker
+
++ Amazon EC2
+
++ Amazon Virtual Private Cloud
+
 # Use
 
 How to use.
