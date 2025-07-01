@@ -15,6 +15,44 @@ Welcome to the Documentation wiki!
 - To monitor logs in real-time:
 `tail -f workplace/gatewayplc/log.txt`
 
+# Hardware
+
+## Delivery and Pickup Station (DPS)
+
++ Description: Constraints I/O unit, color recognition, and NFC reader; used for identification and recording of work pieces
+- Tasks: Detect workpieces, assign color data, and store data on NFC tags
+![DPS](https://github.com/AStevePlayer/Documentation/blob/main/8-DPS.png?raw=true)
+
+## Vacuum Gripper Robot (VGR)
+
++ Description: 3-axis robot with pneumatic cylinders and a 3/2-way solenoid valve for suction
+- Tasks: Transporting goods to all of the different parts of the Factory
+![VGR](https://github.com/AStevePlayer/Documentation/blob/main/3-VGR.png?raw=true)
+
+## High-Bay Warehouse (HBW)
+
++ Description: Storage area with retrieval function with stacker crane. Also holds one of the environmental sensors for the Factory
+- Tasks: Organizing and storing workpieces
+![HBW](https://github.com/AStevePlayer/Documentation/blob/main/4-HBW.png?raw=true)
+
+## Multi-Processing Station with Oven (MPO)
+
++ Description: Uses kiln, turntable, and separate VGR; kiln heats work piece, VGR moves to turn table for milling, conveyor takes to SLD
+- Tasks: Heat, move, mill, and eject workpieces
+![MPO](https://github.com/AStevePlayer/Documentation/blob/main/5-MPO.png?raw=true)
+
+## Sorting Line with Color Detection (SLD)
+
++ Description: Components are sorted by reflection (with consideration to ambient lighting). Sorting line starts when the photoelectric barrier is interrupted
+- Tasks: Detect color, sort, and eject workpieces based on color
+![SLD](https://github.com/AStevePlayer/Documentation/blob/main/6-SLD.png?raw=true)
+
+## Sensor Station with Camera (SSC)
+
++ Description: Monitors factory conditions: air temp, humidity, pressure, quality, and brightness. Sits on top of the MPO
+- Tasks: Measure environmental factors, control camera, and display data
+![SSC](https://github.com/AStevePlayer/Documentation/blob/main/7-SSC.png?raw=true)
+
 # System Architecture
 
 ![System Architecture](https://github.com/AStevePlayer/Documentation/blob/main/system_overview.png?raw=true)
