@@ -1,20 +1,5 @@
 Welcome to the Documentation wiki!
 
-# Access
-
-1. SSH into the TXT Controller:
-
-- Hostname: `192.168.0.10`
-- Username: `ft`
-- Password: `fischertechnik`
-- Command: `ssh ft@192.168.0.10`
-
-2. Access Logs
-
-- Example log file path: `workplace/gatewayplc/log.txt`
-- To monitor logs in real-time:
-`tail -f workplace/gatewayplc/log.txt`
-
 # Hardware
 
 ## Delivery and Pickup Station (DPS)
@@ -110,6 +95,24 @@ A virtual EC2 instance is used to run Node-RED inside a Docker container. This a
 ## Amazon Virtual Private Cloud
 
 The entire cloud infrastructure is encapsulated within a Virtual Private Cloud to ensure secure and private networking between all AWS components.
+
+# Access
+
+1. Connect to the university's wifi
+
++ SSID: `eduroam`
++ Requires student info
+
+2. Use HTTP
+
++ IP address: `52.58.103.183`
+> [!WARNING]
+> IP address keeps changing.
++ Port: `80`
++ Link to the back: `http:52.58.103.183:80`
++ Link to the Front: `http:52.58.103.183/ui:80`
++ Username: `admin`
++ Password: `#Nodered\_fabian\_25`
 
 # Use
 
