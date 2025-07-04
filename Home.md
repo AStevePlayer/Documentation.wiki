@@ -98,25 +98,19 @@ The entire cloud infrastructure is encapsulated within a Virtual Private Cloud t
 
 # Access
 
-1. Connect to the university's wifi
-
-+ SSID: `eduroam`
-+ Requires student info
-
-2. Use HTTP
+Use HTTP
 
 + IP address: `52.58.103.183`
 > [!WARNING]
 > IP address keeps changing.
 + Port: `80`
 + Link to the back: `http:52.58.103.183:80`
-+ Link to the Front: `http:52.58.103.183/ui:80`
++ Link to the front: `http:52.58.103.183/ui:80`
 + Username: `admin`
-+ Password: `#Nodered\_fabian\_25`
-
++ Password: `#Nodered_fabian_25`
 # Use
 
-How to use.
+
 
 # Program
 
