@@ -116,41 +116,49 @@ Once at the front, you will be able to see and control some parts of the factory
 ## Active Unit
 
 Displays the current operational status of key factory modules such as the VGR, HBW, SLD, and MPO. Colored indicators show whether the unit is active, in default mode, or in an error state.
+
 ![Active Unit](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_active_unit.png?raw=true)
 
 ## Stock Information
 
 Shows detailed metadata (ID, state, type) for each stock location (A1–C3). These values are extracted from incoming MQTT messages and updated dynamically.
+
 ![Stock Information](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_stock_information.png?raw=true)
 
 ## Stock View
 
 Provides a visual representation of the current storage status. Colored boxes (e.g., blue for type “BLUE”, red for “RED”) indicate the type of part stored in each slot, enabling operators to assess inventory at a glance.
+
 ![Stock View](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_stock_view.png?raw=true)
 
 ## Order
 
 Allows users to initiate an order by selecting a color-coded part. It also shows availability information below each color, including an “in stock” or “not in stock” indicator.
+
 ![Order](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_order.png?raw=true)
 
 ## Sensors
 
 Displays current sensor readings such as temperature, humidity, air pressure, and brightness. Timestamps are shown for each sensor update, indicating when the data was last received.
+
 ![Sensors](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_sensors.png?raw=true)
 
 ## Cam
 
 Embeds a real-time camera feed from the factory floor, allowing visual inspection of the model and process flow.
+
 ![Cam](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_cam.png?raw=true)
 
 ## NFC
 
 Supports the reading and deletion of Near Field Communication (NFC) tags.
+
 ![NFC](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_nfc.png?raw=true)
 
 ## Acknowledge
 
 Allows acknowledgment (ACK) button to manually reset certain factory states or errors.
+
 ![Acknowledge](https://github.com/AStevePlayer/Documentation/blob/main/dashboard_acknowledge.png?raw=true)
 
 # Program
