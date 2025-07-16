@@ -164,9 +164,26 @@ Allows acknowledgment (ACK) button to manually reset certain factory states or e
 # Program
 
 ## TXT Controller
+
+### Communication Interfaces
+
++ The TXT controller acts as a local MQTT broker, bridging the factory and fischertechnik cloud
++ The TXT and PLC communicate via an IoT gateway using the OPC/UA protocol
+![Block Diagram](https://github.com/AStevePlayer/Documentation/blob/main/9-BlockDiagram.png?raw=true)
+
+### Network Structure
+
+- All factory components communicate through I/O and the TXT controller, which connects to the fischertechnik cloud
+- For administrative tasks, access the TXT controller while connected to the TPLink
+![Network Diagram](https://github.com/AStevePlayer/Documentation/blob/main/10-NetworkDiagram.png?raw=true)
+
+### TXT Controller Access
+
 Use SSH
 * Username: `ft`
 * IP address: `192.168.0.10`
 * Command: `ssh ft@192.168.0.10`
-* Password: 'fischertechnik'
+> [!WARNING]
+> Must be connected to TPLink
+* Password: `fischertechnik`
 
