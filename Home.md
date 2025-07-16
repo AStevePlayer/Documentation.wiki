@@ -163,5 +163,10 @@ Allows acknowledgment (ACK) button to manually reset certain factory states or e
 
 # Program
 
-How to program.
+## TXT Controller
+Use SSH
+* Username: `ft`
+* IP address: `192.168.0.10`
+* Command: `ssh ft@192.168.0.10`
+* Password: 'fischertechnik'
 
