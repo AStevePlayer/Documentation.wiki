@@ -193,3 +193,9 @@ Use SSH
 > Must be connected to TPLink
 * Password: `fischertechnik`
 
+## Automation
+
+After having accessed the back, you will be able to see and edit various parts of the Node-RED configuration. If you click and view an `inject` node, you will be presented with an option at the bottom to control the times that node will ‘Inject’. Here, you have the ability to make that respective part of the factory run by itself after a certain period of time. You even have the power to have it continue running at customized time intervals. The same can be done to every part of the factory if needed.
+
+![Inject](https://github.com/AStevePlayer/Documentation/blob/main/Inject.png?raw=true)
+
